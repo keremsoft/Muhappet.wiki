@@ -1,5 +1,3 @@
-# Privacy Policy
-
 You don't have to take our word on all of this. Telegram is an open source project. Anyone can study our API, Protocol and Source Code and make an informed decision.
 
 ## 1. Sharing data
